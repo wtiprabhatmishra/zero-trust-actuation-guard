@@ -1,3 +1,5 @@
+Zero-Trust Actuation Guard
+
 Data Loss Prevention (DLP) Layer
 
 A Python-based security enforcement layer designed to inspect outbound HTTPS requests, detect sensitive information, apply security policies, and require human approval for selected high-risk actions.
